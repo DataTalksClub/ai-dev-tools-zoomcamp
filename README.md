@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-  <a href="https://courses.datatalks.club/register/ai-dev-tools/"><img src="https://user-images.githubusercontent.com/875246/185755203-17945fd1-6b64-46f2-8377-1011dcb1a444.png" height="50" alt="Register"></a>
+  <a href="https://datatalks.club/courses/ai-dev-tools-zoomcamp#register"><img src="https://user-images.githubusercontent.com/875246/185755203-17945fd1-6b64-46f2-8377-1011dcb1a444.png" height="50" alt="Register"></a>
 </p>
 
 <p align="center">
-  <a href="https://courses.datatalks.club/register/ai-dev-tools/">Register</a> |
-  <a href="https://courses.datatalks.club/ai-dev-tools-2026/">Course Platform</a> |
+  <a href="https://datatalks.club/courses/ai-dev-tools-zoomcamp#register">Register</a> |
+  <a href="https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026">Course Platform</a> |
   <a href="https://datatalks.club/slack.html">Join Slack</a> |
   <a href="https://app.slack.com/client/T01ATQK62F8/C09HWT76L95">Course Slack Channel</a> |
   <a href="https://t.me/aidevtoolszoomcamp">Telegram</a> |
@@ -33,9 +33,9 @@
 
 | Resource | Link |
 | --- | --- |
-| Register | [Sign up for the free 2026 cohort](https://courses.datatalks.club/register/ai-dev-tools/) |
+| Register | [Sign up for the free 2026 cohort](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register) |
 | Start date | August 31, 2026 |
-| Learn | [Course platform](https://courses.datatalks.club/ai-dev-tools-2026/) &middot; [Materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) &middot; [Videos](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLuyafXPyhTdbF4s_uNhc43) |
+| Learn | [Course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026) &middot; [Materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) &middot; [Videos](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLuyafXPyhTdbF4s_uNhc43) |
 | Course launch | [Read the launch article](https://aishippingblog.com/p/ai-dev-tools-zoomcamp-2026-starts) |
 | Community | [Slack](https://datatalks.club/slack.html) &middot; [Course channel](https://app.slack.com/client/T01ATQK62F8/C09HWT76L95) &middot; [Telegram](https://t.me/aidevtoolszoomcamp) |
 | Help | [Docs](https://datatalks.club/docs/courses/ai-dev-tools-zoomcamp/) &middot; [Logistics](https://datatalks.club/docs/courses/zoomcamp-logistics/) &middot; [FAQ](https://datatalks.club/faq/ai-dev-tools-zoomcamp.html) |
@@ -103,7 +103,7 @@ You can follow the course as part of the live cohort or use the materials self-p
 | Leaderboard | Yes | No |
 | Peer review | Yes | No |
 | Certificate eligibility | Yes | No |
-| Registration | [Sign up here](https://courses.datatalks.club/register/ai-dev-tools/) | Start from the repository |
+| Registration | [Sign up here](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register) | Start from the repository |
 
 > [!IMPORTANT]
 > "Live cohort" does not mean mandatory live classes. Lectures are pre-recorded. Live cohort means shared deadlines, scored homework, leaderboard participation, peer review, community momentum, and certificate eligibility.

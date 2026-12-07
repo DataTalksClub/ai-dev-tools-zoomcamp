@@ -100,7 +100,7 @@ Which command do you use for running tests?
 
 ## Submission
 
-Submit your homework here: https://courses.datatalks.club/ai-dev-tools-2026/homework/hw2
+Submit your homework here: https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026/homework/hw2
 
 
 

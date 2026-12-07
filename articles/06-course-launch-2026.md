@@ -26,8 +26,8 @@ In this course we give you a tool-agnostic way to work with any coding agent and
 
 Use these links to join the course and find the materials:
 
-- [Register for the course](https://courses.datatalks.club/register/ai-dev-tools/). Registration is free.
-- [Open the course platform](https://courses.datatalks.club/ai-dev-tools-2026/) to see deadlines, submit homework and projects.
+- [Register for the course](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register). Registration is free.
+- [Open the course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026) to see deadlines, submit homework and projects.
 - [Star the course repository](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp). It contains the module materials, recordings, homework, and final-project requirements.
 - [Read the course documentation](https://datatalks.club/docs/courses/ai-dev-tools-zoomcamp/) for prerequisites, setup, logistics, and detailed guidance.
 - [Search the course FAQ](https://datatalks.club/faq/ai-dev-tools-zoomcamp.html) for technical and module-specific questions from previous cohorts.
@@ -66,7 +66,7 @@ By the end of the module, you have a repeatable way to direct an agent and verif
 * [Companion article](https://aishippingblog.com/p/ai-native-development-specifications)
 * [Recording](https://www.youtube.com/watch?v=VUJxJGpaDEs)
 * [Module 1 materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/tree/main/01-ai-native-workflow)
-* Homework: [Instructions](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/blob/main/cohorts/2026/homework/01-ai-native-workflow/homework.md) · [Submit](https://courses.datatalks.club/ai-dev-tools-2026/homework/hw1) — due 2026-09-07
+* Homework: [Instructions](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/blob/main/cohorts/2026/homework/01-ai-native-workflow/homework.md) · [Submit](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026/homework/hw1) — due 2026-09-07
 
 ## Module 2: Build and Ship an AI-Assisted Full-Stack App
 
@@ -79,7 +79,7 @@ You finish with a tested full-stack application that runs locally and follows a 
 * [Companion article](https://aishippingblog.com/p/build-and-ship-a-full-stack-app-with)
 * [Recording](https://www.youtube.com/watch?v=x9dq5nBpDg8)
 * [Module 2 materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/tree/main/02-development)
-* Homework: [Instructions](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/blob/main/cohorts/2026/homework/02-development/homework.md) · [Submit](https://courses.datatalks.club/ai-dev-tools-2026/homework/hw2) — due 2026-09-14
+* Homework: [Instructions](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/blob/main/cohorts/2026/homework/02-development/homework.md) · [Submit](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026/homework/hw2) — due 2026-09-14
 
 ## Module 3: Test, Containerize, and Deploy
 
@@ -92,7 +92,7 @@ You finish with a containerized application that other people can use and a docu
 * [Companion article](https://aishippingblog.com/p/deploy-a-full-stack-app-with-ai-coding)
 * [Recording](https://www.youtube.com/watch?v=gxt5ZDVnBMM)
 * [Module 3 materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/tree/main/03-deployment)
-* Homework: [Instructions](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/blob/main/cohorts/2026/homework/03-deployment/homework.md) · [Submit](https://courses.datatalks.club/ai-dev-tools-2026/homework/hw3) — due 2026-09-21
+* Homework: [Instructions](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/blob/main/cohorts/2026/homework/03-deployment/homework.md) · [Submit](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026/homework/hw3) — due 2026-09-21
 
 ## Module 4: DevOps and Observability for AI-Built Apps
 
@@ -105,7 +105,7 @@ You also run recurring security audits and record enough information to reconstr
 * [Companion article](https://aishippingblog.com/p/devops-and-observability-for-an-ai)
 * [Recording](https://www.youtube.com/watch?v=YkxLo_FRoQw)
 * [Module 4 materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/tree/main/04-devops)
-* Homework: [Instructions](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/blob/main/cohorts/2026/homework/04-devops/homework.md) · [Submit](https://courses.datatalks.club/ai-dev-tools-2026/homework/hw4) — due 2026-09-28
+* Homework: [Instructions](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/blob/main/cohorts/2026/homework/04-devops/homework.md) · [Submit](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026/homework/hw4) — due 2026-09-28
 
 ## Module 5: Coding Agent Capabilities
 
@@ -165,7 +165,7 @@ For more information, read the guides to [course work](https://datatalks.club/do
 
 The leaderboard is optional: it doesn't affect certification. It gives you a way to track your progress alongside the cohort and recognizes contributions beyond homework. You can earn points for submitting homework on time, learning in public, contributing to the FAQ, completing projects, and reviewing peer projects.
 
-The screenshot below shows the [AI Dev Tools Zoomcamp 2025 leaderboard](https://courses.datatalks.club/ai-dev-tools-2025/leaderboard). Your leaderboard profile is anonymous by default, but you can make your name, bio, and links public from your enrollment profile.
+The screenshot below shows the [AI Dev Tools Zoomcamp 2025 leaderboard](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2025/leaderboard). Your leaderboard profile is anonymous by default, but you can make your name, bio, and links public from your enrollment profile.
 
 <figure>
   <img src="images/06-leaderboard-2025.png" alt="The 2025 AI Dev Tools Zoomcamp leaderboard lists participant names, positions, and scores">
@@ -205,10 +205,10 @@ Your project should include:
 
 You also document how you used AI. Show how you described tasks and gave the agent context. Explain how you reviewed generated code, tested the result, and handled permissions. In the later modules, you add operations, security, and agent-extension work around the application.
 
-Homework isn't required for the certificate. To earn the certificate, you need to submit a passing final project during the live cohort and complete the required peer reviews on time. Check the [course platform](https://courses.datatalks.club/ai-dev-tools-2026/) for the exact project and review deadlines.
+Homework isn't required for the certificate. To earn the certificate, you need to submit a passing final project during the live cohort and complete the required peer reviews on time. Check the [course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026) for the exact project and review deadlines.
 
-- [Project 1](https://courses.datatalks.club/ai-dev-tools-2026/project/project1): submit by 2026-10-19 and complete peer reviews by 2026-10-26.
-- [Project 2](https://courses.datatalks.club/ai-dev-tools-2026/project/project2): submit by 2026-11-09 and complete peer reviews by 2026-11-16.
+- [Project 1](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026/project/project1): submit by 2026-10-19 and complete peer reviews by 2026-10-26.
+- [Project 2](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026/project/project2): submit by 2026-11-09 and complete peer reviews by 2026-11-16.
 
 For more information, read the [course-specific project requirements](https://datatalks.club/docs/courses/ai-dev-tools-zoomcamp/project/), the [peer-review guide](https://datatalks.club/docs/courses/zoomcamp-logistics/peer-review/), and the [certification guide](https://datatalks.club/docs/courses/zoomcamp-logistics/certification/).
 
@@ -223,7 +223,7 @@ For an example, open the [Rick Astley certificate from the 2025 course](https://
 
 You don't need to remember every link, but it helps to know where to go for each part of the course.
 
-- Use the [course platform](https://courses.datatalks.club/ai-dev-tools-2026/) for the schedule, deadlines, submission forms, scores, project, and certificate.
+- Use the [course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026) for the schedule, deadlines, submission forms, scores, project, and certificate.
 - Use the [GitHub repository](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) for module materials, recordings, code, homework, and project requirements.
 - Use the [course docs](https://datatalks.club/docs/courses/ai-dev-tools-zoomcamp/) for setup and detailed guidance, and the [Zoomcamp logistics docs](https://datatalks.club/docs/courses/zoomcamp-logistics/) for the shared rules.
 - Search the [AI Dev Tools Zoomcamp FAQ](https://datatalks.club/faq/ai-dev-tools-zoomcamp.html) for technical and module-specific questions.
@@ -233,6 +233,6 @@ You don't need to remember every link, but it helps to know where to go for each
 
 ## Start the course
 
-Open the [course platform](https://courses.datatalks.club/ai-dev-tools-2026/), star the [course repository](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp), and join [Slack](https://datatalks.club/slack.html) and [Telegram](https://t.me/aidevtoolszoomcamp). Then begin with [Module 1](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/tree/main/01-ai-native-workflow).
+Open the [course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026), star the [course repository](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp), and join [Slack](https://datatalks.club/slack.html) and [Telegram](https://t.me/aidevtoolszoomcamp). Then begin with [Module 1](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/tree/main/01-ai-native-workflow).
 
 You can still join after August 31. Check the platform for the deadlines that remain, and start working through the materials.

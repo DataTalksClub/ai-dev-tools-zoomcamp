@@ -108,7 +108,7 @@ What's the command you use for running tests in the terminal?
 
 ## Submission
 
-Submit your homework here: https://courses.datatalks.club/ai-dev-tools-2026/homework/hw1
+Submit your homework here: https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026/homework/hw1
 
 Use the link to repository you created in the homework submission form.
 

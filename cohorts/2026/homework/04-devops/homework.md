@@ -139,7 +139,7 @@ What was the problem?
 
 ## Submission
 
-Submit your homework on the [course platform](https://courses.datatalks.club/ai-dev-tools-2026/homework/hw4). Use the link to your repository. Commit and push your telemetry and alert configuration, responder, incident evidence, and agent's fix.
+Submit your homework on the [course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026/homework/hw4). Use the link to your repository. Commit and push your telemetry and alert configuration, responder, incident evidence, and agent's fix.
 
 ## Learning in Public
 

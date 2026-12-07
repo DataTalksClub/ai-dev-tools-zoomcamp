@@ -105,7 +105,7 @@ What should happen if a test fails in this workflow?
 
 ## Submission
 
-Submit your homework on the [course platform](https://courses.datatalks.club/ai-dev-tools-2026/homework/hw3).
+Submit your homework on the [course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026/homework/hw3).
 
 ## Learning in Public
 
