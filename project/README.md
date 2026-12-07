@@ -31,7 +31,7 @@ You will:
 Reviewing is also the part people remember afterwards. For each project you work out what was built, how it was built, and which technologies it uses, then score it against the criteria below. Every project is slightly different, and those differences are where you pick up things the course did not cover.
 
 > [!NOTE]
-> Exact deadlines and the review workflow live on the [course platform](https://courses.datatalks.club/ai-dev-tools-2026/).
+> Exact deadlines and the review workflow live on the [course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026).
 
 ## Criteria
 

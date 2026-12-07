@@ -99,7 +99,7 @@ chromium \
   --force-device-scale-factor=1.25 \
   --window-size=1440,1900 \
   --screenshot="$shot_dir/page-125.png" \
-  'https://courses.datatalks.club/ai-dev-tools-2026/'
+  'https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026'
 
 convert "$shot_dir/page-125.png" \
   -crop 1200x495+300+680 \

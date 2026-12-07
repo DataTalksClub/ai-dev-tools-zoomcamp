@@ -14,7 +14,7 @@ A free course that helps you use AI tools to write better code, faster.
 </p>
 
 <p align="center">
-<a href="https://courses.datatalks.club/register/ai-dev-tools/"><img src="https://user-images.githubusercontent.com/875246/185755203-17945fd1-6b64-46f2-8377-1011dcb1a444.png" height="50" /></a>
+<a href="https://datatalks.club/courses/ai-dev-tools-zoomcamp#register"><img src="https://user-images.githubusercontent.com/875246/185755203-17945fd1-6b64-46f2-8377-1011dcb1a444.png" height="50" /></a>
 </p>
 
 <p align="center">
@@ -34,11 +34,11 @@ A free course that helps you use AI tools to write better code, faster.
 
 | Resource | Link |
 |----------|------|
-| Registration | [Sign up for the 2026 cohort](https://courses.datatalks.club/register/ai-dev-tools/) |
+| Registration | [Sign up for the 2026 cohort](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register) |
 | Course materials | [GitHub repository](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) |
 | Video lectures | [YouTube playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLuyafXPyhTdbF4s_uNhc43) |
 | Documentation | [Zoomcamp Logistics](https://datatalks.club/docs/courses/zoomcamp-logistics/) · [AI Dev Tools Zoomcamp](https://datatalks.club/docs/courses/ai-dev-tools-zoomcamp/) |
-| Course platform | [AI Dev Tools Zoomcamp 2026](https://courses.datatalks.club/ai-dev-tools-2026/) |
+| Course platform | [AI Dev Tools Zoomcamp 2026](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026) |
 | Slack channel | [#course-ai-dev-tools-zoomcamp](https://app.slack.com/client/T01ATQK62F8/C09HWT76L95) |
 | Announcements | [Telegram](https://t.me/aidevtoolszoomcamp) |
 | FAQ | [FAQ document](https://datatalks.club/faq/ai-dev-tools-zoomcamp.html) |
@@ -69,7 +69,7 @@ There are two ways to follow the course: live and self-paced.
 | Peer Review | ✅ Yes | ❌ No |
 | Certificate | ✅ Yes | ❌ No |
 | Cost | Free | Free |
-| Register | [Sign up here](https://courses.datatalks.club/register/ai-dev-tools/) | Just start learning! |
+| Register | [Sign up here](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register) | Just start learning! |
 
 > [!IMPORTANT]
 > "Live cohort" does not mean live classes. All lectures are pre-recorded. "Live" means working alongside others with deadlines, scored homework, a leaderboard, peer review, and a certificate at the end.

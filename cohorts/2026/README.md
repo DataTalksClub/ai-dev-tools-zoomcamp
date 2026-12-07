@@ -1,6 +1,6 @@
 # AI Dev Tools Zoomcamp 2026
 
-* [Course management platform](https://courses.datatalks.club/ai-dev-tools-2026/)
+* [Course management platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026)
 * [FAQ](https://datatalks.club/faq/ai-dev-tools-zoomcamp.html)
 
 
