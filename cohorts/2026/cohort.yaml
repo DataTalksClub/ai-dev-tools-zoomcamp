@@ -16,3 +16,5 @@ homework:
     source: cohorts/2026/homework/03-deployment/homework.yaml
   - module: 04-devops
     source: cohorts/2026/homework/04-devops/homework.yaml
+  # Module 5 has no graded homework; it is assessed through its deliverable.
+  - module: 05-agent-capabilities

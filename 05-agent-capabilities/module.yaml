@@ -1,0 +1,8 @@
+schema_version: 2
+content_id: 25250480-49af-498e-b0d9-c6595b2939c7
+title: "Coding Agent Building Blocks"
+summary: "Turn repeated workflows into reusable skills, define specialized subagents, and run agent tasks in parallel with git worktrees."
+units:
+  - content_id: e920eb91-5165-4d8a-bebb-65466f7a93fb
+    title: "Coding Agent Building Blocks: Reusable Skills and Specialized Subagents"
+    path: 01-coding-agent-building-blocks.md

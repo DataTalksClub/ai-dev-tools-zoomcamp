@@ -2,6 +2,7 @@
 video_url: https://www.youtube.com/watch?v=YkxLo_FRoQw
 video_duration_seconds: 8053
 prev_url: ../03-deployment/01-test-containerize-and-deploy-an-ai-assisted-app.md
+next_url: ../05-agent-capabilities/01-coding-agent-building-blocks.md
 ---
 # DevOps and Observability for AI-Built Apps
 
@@ -133,5 +134,5 @@ Did you take notes? You can share them here.
 - Add a link to your notes above this line
 
 <!-- nav:start -->
-[← Previous: Test, Containerize, and Deploy an AI-Assisted App](../03-deployment/01-test-containerize-and-deploy-an-ai-assisted-app.md)
+[← Previous: Test, Containerize, and Deploy an AI-Assisted App](../03-deployment/01-test-containerize-and-deploy-an-ai-assisted-app.md) · [Next: Coding Agent Building Blocks: Reusable Skills and Specialized Subagents →](../05-agent-capabilities/01-coding-agent-building-blocks.md)
 <!-- nav:end -->
