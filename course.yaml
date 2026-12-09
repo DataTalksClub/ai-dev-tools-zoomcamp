@@ -10,19 +10,19 @@ cohorts:
     content: cohorts/2025
     legacy: true
 description: |
-  AI Dev Tools Zoomcamp is a free, hands-on course on disciplined AI-assisted software development. Across five modules you turn a product idea into a spec and a backlog that coding agents implement and verify, build a full-stack application with AI assistants, test, containerize, and deploy it with CI/CD, add release controls, observability, and an AI on-call responder, and extend coding agents with reusable skills and specialized subagents.
+  AI Dev Tools Zoomcamp is a free course on building software with AI assistants and coding agents. In five modules, you turn a product idea into a spec and a backlog that coding agents implement and check. You build a full-stack application with AI assistants, then test it, put it in a container, and deploy it with CI/CD. Later modules add release controls, observability, an AI on-call responder, and reusable skills and subagents for coding agents.
 
-  Each module has a video lecture and a homework assignment, and the course finishes with a project of your own, built end to end with AI tools.
-outcome: Build disciplined software workflows with AI assistants, agents, testing, and automation.
+  Each module has a video lecture and a homework assignment. The course finishes with a project of your own, built end to end with AI tools.
+outcome: Use AI assistants and coding agents to build, test, and deploy a full-stack application.
 starting_point: You can build software manually and want to make AI assistants part of a reliable development workflow.
 prerequisites: You can write basic code, use Git, and work in the command line. You don't need prior experience with coding agents.
 progression:
   - heading: Start with experience building software
-    description: I can build applications, but I want AI assistants to help without giving up control of the result.
+    description: You can build applications and want AI assistants to help while you stay in control of the code.
   - heading: Practice directing, reviewing and testing AI coding agents
-    description: I practice specifying work for coding agents, reviewing what they build, and testing, deploying, and monitoring the result.
+    description: You write specs for coding agents and check their work with tests, CI/CD, and monitoring.
   - heading: Finish with an application built and deployed with AI tools
-    description: I use a disciplined AI-assisted workflow to take my own software project from idea to deployment.
+    description: You take your own project from idea to deployment with AI assistants and coding agents.
 urls:
   repository: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp
   docs: https://datatalks.club/docs/courses/ai-dev-tools-zoomcamp/
