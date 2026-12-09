@@ -17,11 +17,11 @@ outcome: Build disciplined software workflows with AI assistants, agents, testin
 starting_point: You can build software manually and want to make AI assistants part of a reliable development workflow.
 prerequisites: You can write basic code, use Git, and work in the command line. You don't need prior experience with coding agents.
 progression:
-  - heading: I write software without a reliable AI workflow
+  - heading: Start with experience building software
     description: I can build applications, but I want AI assistants to help without giving up control of the result.
-  - heading: I learn to direct and verify AI agents
+  - heading: Practice directing, reviewing and testing AI coding agents
     description: I practice specifying work for coding agents, reviewing what they build, and testing, deploying, and monitoring the result.
-  - heading: I ship an application built with AI tools
+  - heading: Finish with an application built and deployed with AI tools
     description: I use a disciplined AI-assisted workflow to take my own software project from idea to deployment.
 urls:
   repository: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp
