@@ -10,9 +10,9 @@ cohorts:
     content: cohorts/2025
     legacy: true
 description: |
-  AI Dev Tools Zoomcamp is a free course on building software with AI assistants and coding agents. In five modules, you turn a product idea into a spec and a backlog that coding agents implement and check. You build a full-stack application with AI assistants, then test it, put it in a container, and deploy it with CI/CD. Later modules add release controls, observability, an AI on-call responder, and reusable skills and subagents for coding agents.
+  AI Dev Tools Zoomcamp is a free course on building software with AI assistants and coding agents. In five modules, you turn a product idea into a spec and a backlog that coding agents implement and check. You build a full-stack application with AI assistants, then test it, put it in a container, and deploy it with CI/CD. In later modules you add release controls, observability, an AI on-call responder, and reusable skills and subagents for coding agents.
 
-  Each module has a video lecture and a homework assignment. The course finishes with a project of your own, built end to end with AI tools.
+  Each module has a video lecture and a homework assignment. You finish the course with a project of your own, built end to end with AI tools.
 outcome: Use AI assistants and coding agents to build, test, and deploy a full-stack application.
 starting_point: You can build software manually and want to make AI assistants part of a reliable development workflow.
 prerequisites: You can write basic code, use Git, and work in the command line. You don't need prior experience with coding agents.
