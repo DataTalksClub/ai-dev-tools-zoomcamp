@@ -33,8 +33,8 @@
 
 | Resource | Link |
 | --- | --- |
-| Register | [Sign up for the free 2026 cohort](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register) |
-| Start date | August 31, 2026 |
+| Register | [Hear about the next cohort](https://datatalks.club/courses/ai-dev-tools-zoomcamp) |
+| Start date | Self-paced: start anytime. The next live cohort is not scheduled yet. |
 | Learn | [Course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026) &middot; [Materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) &middot; [Videos](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLuyafXPyhTdbF4s_uNhc43) |
 | Course launch | [Read the launch article](https://aishippingblog.com/p/ai-dev-tools-zoomcamp-2026-starts) |
 | Community | [Slack](https://datatalks.club/slack.html) &middot; [Course channel](https://app.slack.com/client/T01ATQK62F8/C09HWT76L95) &middot; [Telegram](https://t.me/aidevtoolszoomcamp) |
@@ -96,14 +96,14 @@ You can follow the course as part of the live cohort or use the materials self-p
 
 | | Live Cohort | Self-Paced |
 | --- | --- | --- |
-| Start | August 31, 2026 | Anytime |
+| Start | Not scheduled yet | Anytime |
 | Cost | Free | Free |
 | Lectures | Pre-recorded | Pre-recorded |
 | Homework | Graded | Available, but not scored |
 | Leaderboard | Yes | No |
 | Peer review | Yes | No |
 | Certificate eligibility | Yes | No |
-| Registration | [Sign up here](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register) | Start from the repository |
+| Registration | [Hear about the next cohort](https://datatalks.club/courses/ai-dev-tools-zoomcamp) | Start from the repository |
 
 > [!IMPORTANT]
 > "Live cohort" does not mean mandatory live classes. Lectures are pre-recorded. Live cohort means shared deadlines, scored homework, leaderboard participation, peer review, community momentum, and certificate eligibility.
