@@ -130,42 +130,38 @@ Upload your video to LinkedIn, Twitter/X, or YouTube and share the link!
 
 ### Example post for LinkedIn:
 
-```
-🚀 Week 2 of AI Dev Tools Zoomcamp by @DataTalksClub complete!
-
-Built a full-stack app with AI — spec first, then a frontend prototype, an OpenAPI contract, and a FastAPI backend, all with an AI coding agent!
-
-Today I learned how to:
-
-✅ Turn a product spec into a working app
-✅ Use an OpenAPI contract as the source of truth between frontend and backend
-✅ Implement a backend without knowing the framework
-✅ Swap a mock database for SQLite
-✅ Cover the app with tests
-
-Here's my repo: <LINK>
-Demo video: <VIDEO_LINK>
-
-Following along with this amazing course - who else is building with AI?
-
-You can sign up here: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
-```
+> 🚀 Week 2 of AI Dev Tools Zoomcamp by @DataTalksClub complete!
+>
+> Built a full-stack app with AI — spec first, then a frontend prototype, an OpenAPI contract, and a FastAPI backend, all with an AI coding agent!
+>
+> Today I learned how to:
+>
+> ✅ Turn a product spec into a working app\
+> ✅ Use an OpenAPI contract as the source of truth between frontend and backend\
+> ✅ Implement a backend without knowing the framework\
+> ✅ Swap a mock database for SQLite\
+> ✅ Cover the app with tests
+>
+> Here's my repo: [LINK]
+> Demo video: <VIDEO_LINK>
+>
+> Following along with this amazing course - who else is building with AI?
+>
+> You can sign up here: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
 
 ### Example post for X:
 
-```
-🤖 Built a full-stack app with AI!
-
-📝 Spec first, code second
-🎨 Frontend prototype
-📜 FastAPI backend
-💾 SQLite
-✅ Tests
-
-My repo: <LINK>
-Demo: <VIDEO_LINK>
-
-Zero full-stack knowledge → working app in one week!
-
-Join me: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
-```
+> 🤖 Built a full-stack app with AI!
+>
+> 📝 Spec first, code second\
+> 🎨 Frontend prototype\
+> 📜 FastAPI backend\
+> 💾 SQLite\
+> ✅ Tests
+>
+> My repo: [LINK]
+> Demo: <VIDEO_LINK>
+>
+> Zero full-stack knowledge → working app in one week!
+>
+> Join me: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/

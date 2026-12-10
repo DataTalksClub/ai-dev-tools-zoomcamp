@@ -117,42 +117,38 @@ Learning in public helps you explain technical work, get feedback, and keep a re
 
 You can adapt this example for your own post:
 
-```text
-🚀 Week 3 of AI Dev Tools Zoomcamp by @DataTalksClub complete!
-
-Deployed the Agent Relay messaging system to Kubernetes with kind.
-
-Today I learned how to:
-
-✅ Register agents and test the task flow with an integration test
-✅ Build a Docker image and run it with a published port
-✅ Run API + PostgreSQL together with Docker Compose
-✅ Deploy to Kubernetes with kind and verify via port-forward
-✅ Run CI locally with act, deploy v2 only when tests pass
-
-Here's my repo: <LINK>
-
-Following along with this amazing course - who else is shipping with AI?
-
-You can sign up here: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
-```
+> 🚀 Week 3 of AI Dev Tools Zoomcamp by @DataTalksClub complete!
+>
+> Deployed the Agent Relay messaging system to Kubernetes with kind.
+>
+> Today I learned how to:
+>
+> ✅ Register agents and test the task flow with an integration test\
+> ✅ Build a Docker image and run it with a published port\
+> ✅ Run API + PostgreSQL together with Docker Compose\
+> ✅ Deploy to Kubernetes with kind and verify via port-forward\
+> ✅ Run CI locally with act, deploy v2 only when tests pass
+>
+> Here's my repo: [LINK]
+>
+> Following along with this amazing course - who else is shipping with AI?
+>
+> You can sign up here: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
 
 ## Example post for Twitter/X
 
 You can adapt this example for your own post:
 
-```text
-🚀 Deployed an agent messaging system to Kubernetes!
-
-✅ API integration test
-🐳 Docker image + published port
-🐘 Compose + PostgreSQL
-☸️ kind + kubectl deploy
-⚙️ CI with act, ship v2 on green
-
-My repo: <LINK>
-
-"Works on my machine" is no longer the goal.
-
-Join me: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
-```
+> 🚀 Deployed an agent messaging system to Kubernetes!
+>
+> ✅ API integration test\
+> 🐳 Docker image + published port\
+> 🐘 Compose + PostgreSQL\
+> ☸️ kind + kubectl deploy\
+> ⚙️ CI with act, ship v2 on green
+>
+> My repo: [LINK]
+>
+> "Works on my machine" is no longer the goal.
+>
+> Join me: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
