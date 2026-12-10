@@ -149,39 +149,35 @@ Don't worry about being perfect. Everyone starts somewhere, and people love foll
 
 ### Example post for LinkedIn:
 
-```
-🚀 Week 4 of AI Dev Tools Zoomcamp by @DataTalksClub complete!
-
-I investigated a failed Order Tracker release and recovered the app.
-
-Today I learned how to:
-
-✅ Instrument an app with OpenTelemetry: metrics, logs, traces
-✅ View the signals together in Grafana
-✅ Alert on real user impact, not CPU graphs
-✅ Trigger a headless coding agent from an alert
-✅ Deploy a checked fix or escalate automatically
-
-Here's my repo: <LINK>
-
-Following along with this amazing course - who else is automating ops with AI?
-
-You can sign up here: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
-```
+> 🚀 Week 4 of AI Dev Tools Zoomcamp by @DataTalksClub complete!
+>
+> I investigated a failed Order Tracker release and recovered the app.
+>
+> Today I learned how to:
+>
+> ✅ Instrument an app with OpenTelemetry: metrics, logs, traces\
+> ✅ View the signals together in Grafana\
+> ✅ Alert on real user impact, not CPU graphs\
+> ✅ Trigger a headless coding agent from an alert\
+> ✅ Deploy a checked fix or escalate automatically
+>
+> Here's my repo: [LINK]
+>
+> Following along with this amazing course - who else is automating ops with AI?
+>
+> You can sign up here: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
 
 ### Example post for Twitter/X:
 
-```
-🤖 Made Order Tracker observable and tested an incident response loop!
-
-📈 Metrics, logs, traces
-🔔 Alerts on real user impact
-🕵️ Agent investigates, policy authorizes
-✅ Fix and verify, or escalate
-
-My repo: <LINK>
-
-The model may reason. The system must observe, authorize, verify, and remember.
-
-Join me: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
-```
+> 🤖 Made Order Tracker observable and tested an incident response loop!
+>
+> 📈 Metrics, logs, traces\
+> 🔔 Alerts on real user impact\
+> 🕵️ Agent investigates, policy authorizes\
+> ✅ Fix and verify, or escalate
+>
+> My repo: [LINK]
+>
+> The model may reason. The system must observe, authorize, verify, and remember.
+>
+> Join me: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/
