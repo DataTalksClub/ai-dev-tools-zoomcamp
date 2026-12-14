@@ -38,6 +38,7 @@
 | Learn | [Course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026) &middot; [Materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) &middot; [Videos](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLuyafXPyhTdbF4s_uNhc43) |
 | Course launch | [Read the launch article](https://aishippingblog.com/p/ai-dev-tools-zoomcamp-2026-starts) |
 | Community | [Slack](https://datatalks.club/slack.html) &middot; [Course channel](https://app.slack.com/client/T01ATQK62F8/C09HWT76L95) &middot; [Telegram](https://t.me/aidevtoolszoomcamp) |
+| Academy | [DataTalks.Club Academy](https://datatalks.club/academy/) for experienced developers in Berlin |
 | Help | [Docs](https://datatalks.club/docs/courses/ai-dev-tools-zoomcamp/) &middot; [Logistics](https://datatalks.club/docs/courses/zoomcamp-logistics/) &middot; [FAQ](https://datatalks.club/faq/ai-dev-tools-zoomcamp.html) |
 
 > [!NOTE]
@@ -249,6 +250,10 @@ Course announcements are posted in the [Telegram channel](https://t.me/aidevtool
 Share your progress with the hashtag `#aidevtools` and tag Alexey Grigorev or DataTalksClub. Learning in public helps you stay accountable, meet other learners, and build visible proof of your work.
 
 See the [learning in public guide](https://datatalks.club/docs/courses/zoomcamp-logistics/learning-in-public/).
+
+## Academy
+
+For experienced developers who want structured, in-person training beyond this free course: [DataTalks.Club Academy](https://datatalks.club/academy/) in Berlin builds on these foundations with daily practice using Claude Code and Cursor on production AI systems.
 
 ## Sponsors
 
