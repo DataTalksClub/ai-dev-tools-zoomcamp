@@ -1,4 +1,5 @@
 ---
+video_url: https://www.youtube.com/watch?v=t8OrAjNO2Zs
 prev_url: ../04-devops/01-devops-and-observability-for-ai-built-apps.md
 ---
 # Coding Agent Building Blocks: Reusable Skills and Specialized Subagents

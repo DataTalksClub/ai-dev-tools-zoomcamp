@@ -20,7 +20,7 @@
   <a href="https://datatalks.club/slack.html">Join Slack</a> |
   <a href="https://app.slack.com/client/T01ATQK62F8/C09HWT76L95">Course Slack Channel</a> |
   <a href="https://t.me/aidevtoolszoomcamp">Telegram</a> |
-  <a href="https://www.youtube.com/playlist?list=PL3MmuxUbc_hLuyafXPyhTdbF4s_uNhc43">YouTube Playlist</a> |
+  <a href="#2026-recordings">2026 Recordings</a> |
   <a href="https://datatalks.club/faq/ai-dev-tools-zoomcamp.html">FAQ</a>
 </p>
 
@@ -35,7 +35,7 @@
 | --- | --- |
 | Register | [Hear about the next cohort](https://datatalks.club/courses/ai-dev-tools-zoomcamp) |
 | Start date | Self-paced: start anytime. The next live cohort is not scheduled yet. |
-| Learn | [Course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026) &middot; [Materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) &middot; [Videos](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLuyafXPyhTdbF4s_uNhc43) |
+| Learn | [Course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp/2026) &middot; [Materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) &middot; [2026 recordings](#2026-recordings) |
 | Course launch | [Read the launch article](https://aishippingblog.com/p/ai-dev-tools-zoomcamp-2026-starts) |
 | Community | [Slack](https://datatalks.club/slack.html) &middot; [Course channel](https://app.slack.com/client/T01ATQK62F8/C09HWT76L95) &middot; [Telegram](https://t.me/aidevtoolszoomcamp) |
 | Academy | [DataTalks.Club Academy](https://datatalks.club/academy/) for experienced developers in Berlin |
@@ -112,9 +112,21 @@ You can follow the course as part of the live cohort or use the materials self-p
 Self-paced steps:
 
 1. Follow the materials in this repository.
-2. Watch the videos in the [course playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLuyafXPyhTdbF4s_uNhc43).
+2. Watch the [2026 recordings](#2026-recordings) in module order.
 3. Ask questions and share progress in [DataTalks.Club Slack](https://datatalks.club/slack.html).
 4. Do the homework for practice and build a portfolio project.
+
+## 2026 Recordings
+
+| Module | Recording |
+| --- | --- |
+| 1. AI-Native Developer Workflow | [How to Work with AI Coding Agents](https://www.youtube.com/watch?v=VUJxJGpaDEs) |
+| 2. Build and Ship an AI-Assisted Full-Stack App | [Build and Ship a Full-Stack App with AI Coding Assistants](https://www.youtube.com/watch?v=x9dq5nBpDg8) |
+| 3. Test, Containerize, and Deploy an AI-Assisted App | [Test, Containerize, and Deploy an AI-Assisted App](https://www.youtube.com/watch?v=gxt5ZDVnBMM) |
+| 4. DevOps and Observability for AI-Built Apps | [DevOps and Observability for AI-Built Apps](https://www.youtube.com/watch?v=YkxLo_FRoQw) |
+| 5. Coding Agent Building Blocks | [Coding Agent Building Blocks: Reusable Skills and Specialized Subagents](https://www.youtube.com/watch?v=t8OrAjNO2Zs) |
+
+The [2025 edition recordings](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLuyafXPyhTdbF4s_uNhc43) follow a different syllabus and module numbering, including a sixth module on automation with n8n.
 
 ## Syllabus
 
