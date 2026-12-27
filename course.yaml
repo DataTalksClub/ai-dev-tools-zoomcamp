@@ -34,3 +34,21 @@ instructors:
     url: https://linkedin.com/in/agrigorev
   - name: Bhavani Ravi
     url: https://www.linkedin.com/in/bhavanicodes
+syllabus:
+  - title: "Module 1: AI-Native Developer Workflow"
+    slug: ai-native-workflow
+    summary: "Use specs, context, role-based review, and engineering loops to guide AI-assisted development."
+  - title: "Module 2: Build and Ship an AI-Assisted Full-Stack App"
+    slug: development
+    summary: "Build a tested full-stack app from a product spec, OpenAPI contract, FastAPI backend, and database."
+  - title: "Module 3: Test, Containerize, and Deploy an AI-Assisted App"
+    slug: deployment
+    summary: "Add integration tests, containers, CI/CD, and a production deployment with a rollback path."
+  - title: "Module 4: DevOps and Observability for AI-Built Apps"
+    slug: devops
+    summary: "Instrument an app, investigate failures from telemetry, and gate agent-assisted operations safely."
+  - title: "Module 5: Coding Agent Building Blocks: Reusable Skills and Specialized Subagents"
+    slug: agent-capabilities
+    summary: "Turn repeated workflows into reusable skills, define specialized subagents, and run agent tasks in parallel with git worktrees."
+  - title: "Final Project"
+    project: project1
